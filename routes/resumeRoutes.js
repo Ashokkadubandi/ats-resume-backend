@@ -17,4 +17,11 @@ const upload = multer({ storage: storage });
 // Sample route for resume processing
 router.post('/resume', upload.single('resume'), resumeController);
 
+router.get('/res',(req,res) => {
+    res.status(200).json({
+        msg:'Required 200',
+        server:'Perfect runs on laptop and mobile'
+    })
+})
+
 module.exports = router

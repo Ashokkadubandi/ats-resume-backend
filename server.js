@@ -11,9 +11,11 @@ app.use(CORS({
 }
 ))
 
+
 // app.use(CORS())
 app.use(express.json());
 app.use('/api', resumeRoutes);
+app.use('/api/result',resumeRoutes)
 
 
 
