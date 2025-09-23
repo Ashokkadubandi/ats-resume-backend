@@ -4,12 +4,7 @@ const CORS = require('cors')
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-app.use(CORS({
-  origin:['https://ats-resume-frontend.vercel.app/'],
-  methods:['GET','POST','PUT','DELETE'],
-  allowedHeaders:['Content-Type','Authorization']
-}
-))
+app.use(CORS())
 
 
 // app.use(CORS())
