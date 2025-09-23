@@ -6,7 +6,7 @@ const PORT = process.env.PORT || 3000;
 
 
 app.use(CORS({
-  origin: 'https://ats-resume-frontend-mzcrpt8wi-ashoks-projects-e7299efe.vercel.app/'
+  origin: 'https://ats-resume-frontend.vercel.app'
 }));
 
 
