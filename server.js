@@ -13,7 +13,7 @@ app.use(CORS({
 
 
 // app.use(CORS())
-app.use(express.json());
+
 app.use('/api', resumeRoutes);
 app.use('/api/result',resumeRoutes)
 
@@ -22,3 +22,5 @@ app.use('/api/result',resumeRoutes)
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
 });
+
+app.use(express.json());
